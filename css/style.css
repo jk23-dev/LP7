@@ -6,7 +6,7 @@ body {
 }
 
 /* ===== SKIP NAV ===== */
-
+a { color: #7A3B10; text-decoration: underline;}
 /* ===== HEADER ===== */
 nav ul { display: flex; flex-direction: column; padding: 0; margin: 0;}
 /* ===== BODY ===== */
