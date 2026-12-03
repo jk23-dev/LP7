@@ -4,7 +4,8 @@
 body {
     background-color: #fff8E7;
 }
-
+a:hover,
+a:focus-visible {color: #7A3B10;}
 /* ===== SKIP NAV ===== */
 a { color: #7A3B10; text-decoration: underline;}
 /* ===== HEADER ===== */
@@ -17,6 +18,5 @@ h3 { color: #6B4423; font-size: 1.3rem; font-style: italic;}
 
 
 /* ===== REGISTER ===== */
-a:hover,
-a:focus-visible {color: #7A3B10;}
+form { border: 2px solid #6B4423; border-radius: 8px; padding: 1.5rem; }
 /* ===== FOOTER ===== */
